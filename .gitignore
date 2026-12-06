@@ -1,0 +1,9 @@
+NEWS-RESEARCH-20261205.md
+research-early-*.md
+research-late-*.md
+WAKE-PLAN.md
+kit/
+kit.zip
+__pycache__/
+*.pyc
+out/
